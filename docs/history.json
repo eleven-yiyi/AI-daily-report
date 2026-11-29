@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026年11月29日",
+    "slug": "2026-11-29",
+    "filename": "ribao_2026-11-29.html",
+    "news_count": 4,
+    "knowledge_count": 3,
+    "tools_count": 3,
+    "headlines": [
+      "AI 解决黎曼猜想，但人类需数月理解其1700万行证明",
+      "CrowdStrike收购Zscaler，打造网络级AI‘一键关停’机制",
+      "Nvidia 暂停向东南亚发货AI芯片，美出口管制持续加压"
+    ]
+  },
+  {
     "date": "2026年11月28日",
     "slug": "2026-11-28",
     "filename": "ribao_2026-11-28.html",
