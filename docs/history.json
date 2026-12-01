@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026年12月01日",
+    "slug": "2026-12-01",
+    "filename": "ribao_2026-12-01.html",
+    "news_count": 4,
+    "knowledge_count": 3,
+    "tools_count": 3,
+    "headlines": [
+      "Anthropic推迟下一代AI模型训练六周，聚焦安全增强",
+      "Anthropic发布突破性后量子密码学研究，但不威胁当前加密体系",
+      "AI加速破解数学核心难题：AI辅助证明‘No.1数学问题’取得突破"
+    ]
+  },
+  {
     "date": "2026年11月30日",
     "slug": "2026-11-30",
     "filename": "ribao_2026-11-30.html",
