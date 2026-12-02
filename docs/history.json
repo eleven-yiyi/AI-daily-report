@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026年12月02日",
+    "slug": "2026-12-02",
+    "filename": "ribao_2026-12-02.html",
+    "news_count": 5,
+    "knowledge_count": 4,
+    "tools_count": 4,
+    "headlines": [
+      "Google发布Gemini 4 Live与Live Translate，语音延迟降低至竞品1/3",
+      "Amazon开源高性能AI模型Ergo，单芯片达2200 token/s",
+      "Anthropic推迟下一代模型训练6周，专注安全加固"
+    ]
+  },
+  {
     "date": "2026年12月01日",
     "slug": "2026-12-01",
     "filename": "ribao_2026-12-01.html",
