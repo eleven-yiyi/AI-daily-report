@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026年12月04日",
+    "slug": "2026-12-04",
+    "filename": "ribao_2026-12-04.html",
+    "news_count": 4,
+    "knowledge_count": 3,
+    "tools_count": 3,
+    "headlines": [
+      "NSA紧急呼吁加速迁移到后量子密码学，AI或已威胁现有加密体系",
+      "Nvidia CEO Jensen Huang参议院听证会信誉严重受损，多起矛盾证词引发调查",
+      "谷歌发布Gemini 4 Live语音模型，实时翻译与交互性能达竞品三倍"
+    ]
+  },
+  {
     "date": "2026年12月02日",
     "slug": "2026-12-02",
     "filename": "ribao_2026-12-02.html",
