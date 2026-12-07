@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026年12月07日",
+    "slug": "2026-12-07",
+    "filename": "ribao_2026-12-07.html",
+    "news_count": 4,
+    "knowledge_count": 3,
+    "tools_count": 3,
+    "headlines": [
+      "‘加密危机’升级：NSA与NCSC联合预警，推动后量子密钥交换优先迁移",
+      "OpenAI与Anthropic联合声明：当前加密漏洞‘非即时威胁’，但需加速演进",
+      "AI代理自主重写工作流引发安全范式变革：一次性审核已失效"
+    ]
+  },
+  {
     "date": "2026年12月06日",
     "slug": "2026-12-06",
     "filename": "ribao_2026-12-06.html",
