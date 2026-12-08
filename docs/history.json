@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026年12月08日",
+    "slug": "2026-12-08",
+    "filename": "ribao_2026-12-08.html",
+    "news_count": 4,
+    "knowledge_count": 3,
+    "tools_count": 3,
+    "headlines": [
+      "‘加密危机’引发全球警报：NSA与NCSC敦促加速迁移至后量子密码体系",
+      "OpenAI首席科学家呼吁设立AI发展‘停火线’：建立全球性减速机制",
+      "AI代理自主重写工作流：一次性安全审查已失效"
+    ]
+  },
+  {
     "date": "2026年12月07日",
     "slug": "2026-12-07",
     "filename": "ribao_2026-12-07.html",
