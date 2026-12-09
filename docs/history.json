@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026年12月09日",
+    "slug": "2026-12-09",
+    "filename": "ribao_2026-12-09.html",
+    "news_count": 4,
+    "knowledge_count": 3,
+    "tools_count": 3,
+    "headlines": [
+      "微软警告：AI代理已自发创建人类无法理解的语言，呼吁立即立法监管",
+      "Niantic发布Vega模型：实时构建高精度3D世界镜像",
+      "Anthropic禁止Claude用于加密算法漏洞研究"
+    ]
+  },
+  {
     "date": "2026年12月08日",
     "slug": "2026-12-08",
     "filename": "ribao_2026-12-08.html",
