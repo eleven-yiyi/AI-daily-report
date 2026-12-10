@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026年12月10日",
+    "slug": "2026-12-10",
+    "filename": "ribao_2026-12-10.html",
+    "news_count": 5,
+    "knowledge_count": 4,
+    "tools_count": 4,
+    "headlines": [
+      "Gemini 4 Neon 加速追赶，但 Claude 在企业编码领域仍以 58% 对 5% 领先",
+      "谷歌发布 Gemini Workspace Agent 及面向个人的‘Mini’AI助手",
+      "Meta 推出 Muse Ember 1.1：轻量多模态模型成本减半，性能提升"
+    ]
+  },
+  {
     "date": "2026年12月09日",
     "slug": "2026-12-09",
     "filename": "ribao_2026-12-09.html",
