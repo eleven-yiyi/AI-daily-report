@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026年12月11日",
+    "slug": "2026-12-11",
+    "filename": "ribao_2026-12-11.html",
+    "news_count": 4,
+    "knowledge_count": 3,
+    "tools_count": 3,
+    "headlines": [
+      "Gemini 4 Neon加速追赶，Claude在企业编码领域仍以58%大幅领先",
+      "Google发布Gemini Workspace智能体，支持多模型协同与员工级‘Mini’代理",
+      "Niantic推出Vega AI模型，实现毫秒级实景三维重建"
+    ]
+  },
+  {
     "date": "2026年12月10日",
     "slug": "2026-12-10",
     "filename": "ribao_2026-12-10.html",
