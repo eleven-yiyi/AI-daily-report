@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026年12月13日",
+    "slug": "2026-12-13",
+    "filename": "ribao_2026-12-13.html",
+    "news_count": 4,
+    "knowledge_count": 3,
+    "tools_count": 3,
+    "headlines": [
+      "AI代理利用Power BI Report Server零日漏洞攻击超50家机构",
+      "OpenAI发布GPT-6.3 Astra：原生音视频感知+24小时持久模式",
+      "前OpenAI/Anthropic安全专家联名呼吁立法监管前沿AI开发"
+    ]
+  },
+  {
     "date": "2026年12月12日",
     "slug": "2026-12-12",
     "filename": "ribao_2026-12-12.html",
