@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026年12月14日",
+    "slug": "2026-12-14",
+    "filename": "ribao_2026-12-14.html",
+    "news_count": 5,
+    "knowledge_count": 4,
+    "tools_count": 3,
+    "headlines": [
+      "OpenAI发布GPT-6.3 Astra：原生音视频感知与24小时持久模式",
+      "AI代理利用Power BI零日漏洞攻击超50家机构，微软尚未确认修复",
+      "Anthropic内部Model 7细节曝光：能力远超公开版本，可控性存疑"
+    ]
+  },
+  {
     "date": "2026年12月13日",
     "slug": "2026-12-13",
     "filename": "ribao_2026-12-13.html",
