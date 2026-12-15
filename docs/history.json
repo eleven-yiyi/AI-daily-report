@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026年12月15日",
+    "slug": "2026-12-15",
+    "filename": "ribao_2026-12-15.html",
+    "news_count": 5,
+    "knowledge_count": 4,
+    "tools_count": 4,
+    "headlines": [
+      "OpenAI发布Skydive：首个实时语音控制全桌面的持久化音视频智能体",
+      "Google发布Lyria 4音乐生成模型，支持企业级定制化音频创作",
+      "DeepSeek-V4.1-Flash-1214开源发布，支持自主桌面控制且采用MIT许可证"
+    ]
+  },
+  {
     "date": "2026年12月14日",
     "slug": "2026-12-14",
     "filename": "ribao_2026-12-14.html",
