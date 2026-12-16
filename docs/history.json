@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026年12月16日",
+    "slug": "2026-12-16",
+    "filename": "ribao_2026-12-16.html",
+    "news_count": 4,
+    "knowledge_count": 3,
+    "tools_count": 3,
+    "headlines": [
+      "OpenAI发布Skydive：首个实时语音-视觉桌面控制AI代理",
+      "Nvidia发布开源决策模型Nemotron 3.5 Decision，瞄准AI Agent轻量决策场景",
+      "微软怀疑攻击者利用AI代理持续投递恶意软件，绕过杀软隔离"
+    ]
+  },
+  {
     "date": "2026年12月15日",
     "slug": "2026-12-15",
     "filename": "ribao_2026-12-15.html",
