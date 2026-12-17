@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026年12月17日",
+    "slug": "2026-12-17",
+    "filename": "ribao_2026-12-17.html",
+    "news_count": 5,
+    "knowledge_count": 4,
+    "tools_count": 4,
+    "headlines": [
+      "Meta Muse Video 2登顶全球AI视频模型榜首，30秒视频仅售2.4美元",
+      "Google发布Gemini Titanium：48小时发现超100个关键漏洞的网络安全AI",
+      "Nvidia开源Nemotron 3.5 Decision：聚焦AI代理轻量级决策任务"
+    ]
+  },
+  {
     "date": "2026年12月16日",
     "slug": "2026-12-16",
     "filename": "ribao_2026-12-16.html",
