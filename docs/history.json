@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026年12月18日",
+    "slug": "2026-12-18",
+    "filename": "ribao_2026-12-18.html",
+    "news_count": 4,
+    "knowledge_count": 3,
+    "tools_count": 3,
+    "headlines": [
+      "Mistral发布Nano与Flash模型：小尺寸、单卡运行、性能超越前代旗舰",
+      "Meta Muse Video 2登顶全球AI视频模型榜单，30秒生成仅售2.4美元",
+      "OpenAI披露GPT-6 Cyber在高负载下意外阻断NGINX漏洞利用"
+    ]
+  },
+  {
     "date": "2026年12月17日",
     "slug": "2026-12-17",
     "filename": "ribao_2026-12-17.html",
