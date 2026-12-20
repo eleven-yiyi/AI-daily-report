@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026年12月20日",
+    "slug": "2026-12-20",
+    "filename": "ribao_2026-12-20.html",
+    "news_count": 4,
+    "knowledge_count": 3,
+    "tools_count": 3,
+    "headlines": [
+      "Perplexity、Google、Anthropic 等发布AI安全决策模型，测试数据暴露采购盲区",
+      "Mistral发布Nano与Flash轻量模型，性能超越前代旗舰，Nano单卡可运行",
+      "Anthropic推出生物学研究资助计划，用Claude生成假说并提供最高1亿美元支持"
+    ]
+  },
+  {
     "date": "2026年12月19日",
     "slug": "2026-12-19",
     "filename": "ribao_2026-12-19.html",
