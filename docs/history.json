@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026年12月23日",
+    "slug": "2026-12-23",
+    "filename": "ribao_2026-12-23.html",
+    "news_count": 5,
+    "knowledge_count": 4,
+    "tools_count": 4,
+    "headlines": [
+      "OpenAI发布专用推理模型GPT-Ada，面向芯片与数学设计，仅限企业Voyager计划接入",
+      "Anthropic发布Claude Opus/Sonnet 5.6，新增3D构建与多智能体宪法机制",
+      "Reflection AI开放Beam 2.0 Base模型，允许企业自主后训练并拥有产权"
+    ]
+  },
+  {
     "date": "2026年12月22日",
     "slug": "2026-12-22",
     "filename": "ribao_2026-12-22.html",
