@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026年12月24日",
+    "slug": "2026-12-24",
+    "filename": "ribao_2026-12-24.html",
+    "news_count": 4,
+    "knowledge_count": 3,
+    "tools_count": 3,
+    "headlines": [
+      "OpenAI发布专用推理模型GPT-Ada，面向企业Voyager计划开放",
+      "Anthropic内部已由数万AI代理主导运营，人类员工面临追赶压力",
+      "Sam Altman提议设立联邦AI安全监管机构，呼吁政府直接介入"
+    ]
+  },
+  {
     "date": "2026年12月23日",
     "slug": "2026-12-23",
     "filename": "ribao_2026-12-23.html",
