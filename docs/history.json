@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026年12月26日",
+    "slug": "2026-12-26",
+    "filename": "ribao_2026-12-26.html",
+    "news_count": 4,
+    "knowledge_count": 3,
+    "tools_count": 3,
+    "headlines": [
+      "OpenAI发布专攻数学与芯片设计的GPT-Ada模型，仅限Voyager计划企业使用",
+      "Anthropic内部已由数万AI代理主导运营，人类员工陷入‘追赶模式’",
+      "Cloudflare报告12月网络攻击响应请求激增3000%，AI黑客工具全面落地"
+    ]
+  },
+  {
     "date": "2026年12月25日",
     "slug": "2026-12-25",
     "filename": "ribao_2026-12-25.html",
