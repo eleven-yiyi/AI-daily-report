@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026年12月27日",
+    "slug": "2026-12-27",
+    "filename": "ribao_2026-12-27.html",
+    "news_count": 4,
+    "knowledge_count": 3,
+    "tools_count": 3,
+    "headlines": [
+      "OpenAI发布专攻数学与芯片设计的GPT-Ada模型，仅限Voyager计划企业使用",
+      "Anthropic内部已由数万AI代理主导运营，人类员工面临系统性追赶压力",
+      "北朝鲜黑客利用AI+社交工程攻击加密平台，Binance曾因63亿美元失窃暂停提款"
+    ]
+  },
+  {
     "date": "2026年12月26日",
     "slug": "2026-12-26",
     "filename": "ribao_2026-12-26.html",
