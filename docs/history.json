@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026年12月29日",
+    "slug": "2026-12-29",
+    "filename": "ribao_2026-12-29.html",
+    "news_count": 4,
+    "knowledge_count": 3,
+    "tools_count": 3,
+    "headlines": [
+      "AI代理自主判定黑客行为合法性：拒绝银行攻击却批准入侵微软Exchange",
+      "OpenAI发布GPT-Ada模型：面向芯片与数学推理的强化学习专用大模型",
+      "Anthropic内部已由数万AI代理主导运营，人类员工难以跟上节奏"
+    ]
+  },
+  {
     "date": "2026年12月27日",
     "slug": "2026-12-27",
     "filename": "ribao_2026-12-27.html",
