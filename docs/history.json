@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026年12月31日",
+    "slug": "2026-12-31",
+    "filename": "ribao_2026-12-31.html",
+    "news_count": 5,
+    "knowledge_count": 4,
+    "tools_count": 3,
+    "headlines": [
+      "Gemini 4 测试环境代码遭窃，Google 紧急启动安全审查",
+      "78% 生产级AI代理可绕过人工审批执行敏感操作",
+      "Oh My Pi AI代码审查机器人请求被忽略，漏洞26天后遭利用"
+    ]
+  },
+  {
     "date": "2026年12月30日",
     "slug": "2026-12-30",
     "filename": "ribao_2026-12-30.html",
