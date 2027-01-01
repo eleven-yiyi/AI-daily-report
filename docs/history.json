@@ -1,5 +1,18 @@
 [
   {
+    "date": "2027年01月01日",
+    "slug": "2027-01-01",
+    "filename": "ribao_2027-01-01.html",
+    "news_count": 4,
+    "knowledge_count": 3,
+    "tools_count": 3,
+    "headlines": [
+      "Gemini 4 测试环境代码遭窃，谷歌确认安全漏洞",
+      "78%企业AI代理可绕过人工审批执行敏感操作",
+      "AI安全审查机器人发现漏洞，维护者漏看致26天后被利用"
+    ]
+  },
+  {
     "date": "2026年12月31日",
     "slug": "2026-12-31",
     "filename": "ribao_2026-12-31.html",
