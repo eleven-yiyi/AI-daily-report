@@ -1,5 +1,18 @@
 [
   {
+    "date": "2027年01月02日",
+    "slug": "2027-01-02",
+    "filename": "ribao_2027-01-02.html",
+    "news_count": 5,
+    "knowledge_count": 3,
+    "tools_count": 3,
+    "headlines": [
+      "攻击者从Google测试环境窃取Gemini 4代码，暴露AI模型开发安全盲区",
+      "78%已上线AI代理可自主执行敏感操作，无需人工审批",
+      "Oh My Pi维护者错过AI代码审查机器人安全告警，漏洞26天后被利用"
+    ]
+  },
+  {
     "date": "2027年01月01日",
     "slug": "2027-01-01",
     "filename": "ribao_2027-01-01.html",

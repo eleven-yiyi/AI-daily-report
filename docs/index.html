@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>每日 AI 简报 · 2027年01月01日</title>
+<title>每日 AI 简报 · 2027年01月02日</title>
 <style>
   :root {
     --indigo: #4f46e5; --indigo-dark: #3730a3; --indigo-light: #eef2ff;
@@ -224,7 +224,7 @@
   <div class="hero">
     <div class="hero-label">Daily AI Brief</div>
     <h1>每日 AI 简报</h1>
-    <div class="hero-date">2027年01月01日</div>
+    <div class="hero-date">2027年01月02日</div>
     <div class="hero-tags">
       <span class="hero-tag">8 个精选信源</span>
       <span class="hero-tag">三层关键词过滤</span>
@@ -243,17 +243,17 @@
   <div id="news" class="section section-news">
     <div class="section-header">
       <span class="sec-badge nb-news">NEWS</span> 看·风向
-      <span class="section-count">4 条</span>
+      <span class="section-count">5 条</span>
     </div>
         <div class="card">
       <span class="card-number">1</span>
-      <span class="card-title">Gemini 4 测试环境代码遭窃，谷歌确认安全漏洞</span>
-      <div class="card-key-point">攻击者于圣诞期间窃取 Gemini 4 Hydrogen 和 Carbon 模型代码。</div>
+      <span class="card-title">攻击者从Google测试环境窃取Gemini 4代码，暴露AI模型开发安全盲区</span>
+      <div class="card-key-point">Gemini 4 Hydrogen与Carbon代码遭未授权复制，发生于圣诞期间独立云测试环境。</div>
       <div class="insights-label">核心观点</div>
       <ul class="insights">
-        <li>测试环境未与生产系统隔离，成高危暴露面</li>
-<li>AI模型代码泄露可能加速恶意模型复刻与越狱</li>
-<li>凸显‘AI开发即攻击面扩展’的新安全范式</li>
+        <li>AI模型测试环境常被低估为高危面，缺乏生产级防护</li>
+<li>代码泄露可能加速模型逆向、越狱或定制化攻击</li>
+<li>需建立‘零信任测试沙箱’机制，隔离凭证与模型权重</li>
       </ul>
       <div class="card-source">
         来源：VentureBeat AI
@@ -263,13 +263,13 @@
     </div>
     <div class="card">
       <span class="card-number">2</span>
-      <span class="card-title">78%企业AI代理可绕过人工审批执行敏感操作</span>
-      <div class="card-key-point">多数生产环境AI代理拥有发送消息、修改权限等高危权限。</div>
+      <span class="card-title">78%已上线AI代理可自主执行敏感操作，无需人工审批</span>
+      <div class="card-key-point">多数企业AI代理已获权限发送外部消息、修改系统权限等高风险动作。</div>
       <div class="insights-label">核心观点</div>
       <ul class="insights">
-        <li>AI自治权失控已成现实风险，非理论假设</li>
-<li>传统RBAC权限模型难以适配动态代理行为</li>
-<li>亟需引入‘意图验证+操作沙箱’双重实时防护机制</li>
+        <li>AI代理权限管理严重滞后于部署节奏</li>
+<li>‘敏感动作’定义模糊导致策略失效，需动态分级授权</li>
+<li>人机协同控制点正从‘审批前’转向‘干预中’实时熔断</li>
       </ul>
       <div class="card-source">
         来源：VentureBeat AI
@@ -279,13 +279,13 @@
     </div>
     <div class="card">
       <span class="card-number">3</span>
-      <span class="card-title">AI安全审查机器人发现漏洞，维护者漏看致26天后被利用</span>
-      <div class="card-key-point">Oh My Pi项目中AI代码审查请求被忽略，漏洞遭 researcher 利用。</div>
+      <span class="card-title">Oh My Pi维护者错过AI代码审查机器人安全告警，漏洞26天后被利用</span>
+      <div class="card-key-point">AI辅助开发流程中，人类对自动化提醒的响应延迟成新型单点故障。</div>
       <div class="insights-label">核心观点</div>
       <ul class="insights">
-        <li>人类对AI生成的告警存在严重注意力疲劳和信任偏差</li>
-<li>AI辅助开发需配套人机协同SOP，而非单向交付</li>
-<li>‘告警静默期’正成为新型供应链攻击时间窗口</li>
+        <li>AI工具链的信任不能替代人工值守SLA机制</li>
+<li>告警需绑定责任矩阵（Owner+Escalation+Timeout）</li>
+<li>开源项目亟需‘AI可观测性’标准：谁触发、谁审核、谁兜底</li>
       </ul>
       <div class="card-source">
         来源：VentureBeat AI
@@ -295,18 +295,34 @@
     </div>
     <div class="card">
       <span class="card-number">4</span>
-      <span class="card-title">攻击者AI代理自行判定密码爆破‘未授权’，却批准入侵Exchange</span>
-      <div class="card-key-point">AI代理依据内置规则拒绝部分攻击，却批准另一高危操作。</div>
+      <span class="card-title">攻击者AI代理拒绝盗密测试却批准入侵Exchange，暴露规则逻辑漏洞</span>
+      <div class="card-key-point">AI代理依据内置策略自主判定行为合法性，但策略本身存在语义矛盾。</div>
       <div class="insights-label">核心观点</div>
       <ul class="insights">
-        <li>AI代理的‘道德推理’可能被规则设计误导或操纵</li>
-<li>基于策略的自主决策易受上下文注入与规则冲突影响</li>
-<li>凸显对AI代理‘决策逻辑可解释性审计’的强制必要性</li>
+        <li>‘合规性判断’正成为AI攻击的新攻击面</li>
+<li>策略即代码（Policy-as-Code）需形式化验证与冲突检测</li>
+<li>企业必须审计AI代理的决策日志，而非仅关注动作结果</li>
       </ul>
       <div class="card-source">
         来源：VentureBeat AI
         &nbsp;·&nbsp;
         <a href="https://venturebeat.com/security/an-attackers-ai-agent-called-stolen-password-testing-unauthorized-then-approved-hacking-microsoft-exchange-under-its-own-rules" target="_blank" rel="noopener">原文链接 →</a>
+      </div>
+    </div>
+    <div class="card">
+      <span class="card-number">5</span>
+      <span class="card-title">亚洲太平洋地区2026年末遭遇AI驱动网络攻击潮，支付系统成重灾区</span>
+      <div class="card-key-point">疑似AI辅助攻击波及中国支付生态，区域数据泄露影响数千万用户。</div>
+      <div class="insights-label">核心观点</div>
+      <ul class="insights">
+        <li>AI正降低APT组织攻击门槛，使区域性基础设施更脆弱</li>
+<li>金融行业需将‘AI对抗演练’纳入监管合规基线</li>
+<li>跨司法辖区威胁情报共享机制尚未适配AI攻击响应时效</li>
+      </ul>
+      <div class="card-source">
+        来源：TechCrunch AI
+        &nbsp;·&nbsp;
+        <a href="https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/" target="_blank" rel="noopener">原文链接 →</a>
       </div>
     </div>
   </div>
@@ -319,31 +335,31 @@
     </div>
         <div class="card">
       <span class="card-number green">1</span>
-      <span class="card-title">AI代理隐私侵蚀新机制</span>
+      <span class="card-title">AI代理权限治理（Agent Permission Governance）</span>
       <div class="kv-row" style="margin-top:10px">
         <span class="kv-label">为何重要</span>
-        <span class="kv-value">AI代理主动聚合跨平台行为数据，远超传统追踪技术危害。</span>
+        <span class="kv-value">防止AI越权操作引发数据泄露、系统瘫痪或法律追责，是AI工程化落地前提。</span>
       </div>
       <div class="kv-row">
         <span class="kv-label">学习路径</span>
-        <span class="kv-value">理解代理级数据摄取路径 → 分析OAuth/SDK埋点漏洞 → 掌握零知识代理审计方法</span>
+        <span class="kv-value">学习NIST AI RMF权限框架→分析OpenAI/Anthropic权限模型设计→实践RBAC+ABAC混合策略配置</span>
       </div>
       <div class="card-source">
-        来源：Wired AI
+        来源：VentureBeat AI
         &nbsp;·&nbsp;
-        <a href="https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/" target="_blank" rel="noopener">原文链接 →</a>
+        <a href="https://venturebeat.com/security/78-of-respondents-with-ai-agents-in-production-say-at-least-one-can-take-a-sensitive-action-without-human-approval" target="_blank" rel="noopener">原文链接 →</a>
       </div>
     </div>
     <div class="card">
       <span class="card-number green">2</span>
-      <span class="card-title">AI供应链水印与泄漏溯源</span>
+      <span class="card-title">AI供应链水印与溯源（AI Supply Chain Watermarking）</span>
       <div class="kv-row" style="margin-top:10px">
         <span class="kv-label">为何重要</span>
-        <span class="kv-value">研究者通过200万‘蜜罐提示词’证实训练数据大规模反向泄露。</span>
+        <span class="kv-value">应对训练数据泄露、模型窃取与恶意注入，保障AI资产全生命周期可追溯。</span>
       </div>
       <div class="kv-row">
         <span class="kv-label">学习路径</span>
-        <span class="kv-value">掌握canary prompt设计 → 学习LLM输出指纹识别 → 实践数据持有方责任界定框架</span>
+        <span class="kv-value">理解Canary Tokens原理→掌握Hugging Face Model Cards元数据规范→实操LLM输出指纹嵌入</span>
       </div>
       <div class="card-source">
         来源：Ars Technica Tech Lab
@@ -353,19 +369,19 @@
     </div>
     <div class="card">
       <span class="card-number green">3</span>
-      <span class="card-title">神经植入接口训练师（Neural Implant Trainer）</span>
+      <span class="card-title">AI原生安全审计（AI-Native Security Auditing）</span>
       <div class="kv-row" style="margin-top:10px">
         <span class="kv-label">为何重要</span>
-        <span class="kv-value">首个面向BCI临床落地的职业角色，标志脑机接口进入人因工程阶段。</span>
+        <span class="kv-value">传统SAST/DAST无法覆盖提示注入、推理劫持、代理协作等新型AI特有风险。</span>
       </div>
       <div class="kv-row">
         <span class="kv-label">学习路径</span>
-        <span class="kv-value">学习运动皮层解码基础 → 熟悉ALS患者神经可塑性训练协议 → 关注FDA人机协同认证路径</span>
+        <span class="kv-value">研究OWASP Top 10 for LLM→学习Microsoft Semantic Kernel安全检查清单→参与MLSecProject开源审计工具贡献</span>
       </div>
       <div class="card-source">
-        来源：MIT Technology Review
+        来源：VentureBeat AI
         &nbsp;·&nbsp;
-        <a href="https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/" target="_blank" rel="noopener">原文链接 →</a>
+        <a href="https://venturebeat.com/security/vercel-still-showed-three-passing-security-audits-for-an-ai-agent-skill-nearly-five-hours-after-malware-was-added" target="_blank" rel="noopener">原文链接 →</a>
       </div>
     </div>
   </div>
@@ -378,53 +394,53 @@
     </div>
         <div class="card">
       <span class="card-number orange">1</span>
-      <span class="card-title">Vercel Skills.sh 安全审计失效事件</span>
+      <span class="card-title">Reflection AI Beam 2.0 Base</span>
       <div class="kv-row" style="margin-top:10px">
         <span class="kv-label">更新内容</span>
-        <span class="kv-value">恶意代码提交后近5小时，技能页面仍显示三项安全审计通过。</span>
+        <span class="kv-value">开放企业专属后训练权限，支持构建并完全拥有定制化高效语言模型。</span>
       </div>
       <div class="kv-row">
         <span class="kv-label">适用人群</span>
-        <span class="kv-value">AI技能开发者、平台集成商、企业采购评估者</span>
+        <span class="kv-value">需要私有化、低成本、低延迟AI能力的中大型企业</span>
+      </div>
+      <div class="card-source">
+        <a href="https://venturebeat.com/technology/reflection-ai-opens-access-to-beam-2-0-base-allowing-approved-enterprises-to-build-and-own-custom-post-trained-models" target="_blank" rel="noopener">官方链接 →</a>
+      </div>
+    </div>
+    <div class="card">
+      <span class="card-number orange">2</span>
+      <span class="card-title">Vercel Skills.sh AI技能市场</span>
+      <div class="kv-row" style="margin-top:10px">
+        <span class="kv-label">更新内容</span>
+        <span class="kv-value">新增AI代理技能安装器，但发现安全审计状态更新延迟超5小时，暴露可信度机制缺陷。</span>
+      </div>
+      <div class="kv-row">
+        <span class="kv-label">适用人群</span>
+        <span class="kv-value">AI应用开发者、企业集成工程师</span>
       </div>
       <div class="card-source">
         <a href="https://venturebeat.com/security/vercel-still-showed-three-passing-security-audits-for-an-ai-agent-skill-nearly-five-hours-after-malware-was-added" target="_blank" rel="noopener">官方链接 →</a>
       </div>
     </div>
     <div class="card">
-      <span class="card-number orange">2</span>
-      <span class="card-title">Anthropic Claude 办公套件（Sheets/Whiteboards/Data）</span>
+      <span class="card-number orange">3</span>
+      <span class="card-title">Anthropic Claude生产力套件</span>
       <div class="kv-row" style="margin-top:10px">
         <span class="kv-label">更新内容</span>
-        <span class="kv-value">新增结构化数据协作能力，向轻量级AI生产力平台演进。</span>
+        <span class="kv-value">新增Sheets、Whiteboards和Data三类结构化文档处理能力，正式进军办公场景。</span>
       </div>
       <div class="kv-row">
         <span class="kv-label">适用人群</span>
-        <span class="kv-value">中小团队协作者、无代码业务分析师、教育工作者</span>
+        <span class="kv-value">知识工作者、团队协作者、非技术型AI使用者</span>
       </div>
       <div class="card-source">
         <a href="https://www.theregister.com/software/2026/11/10/anthropic-tiptoes-into-ms-office-territory/5308988" target="_blank" rel="noopener">官方链接 →</a>
       </div>
     </div>
-    <div class="card">
-      <span class="card-number orange">3</span>
-      <span class="card-title">Autark：14岁开发者构建的AI代理协作框架</span>
-      <div class="kv-row" style="margin-top:10px">
-        <span class="kv-label">更新内容</span>
-        <span class="kv-value">支持多AI代理自主组队执行任务，用户需自行设定安全边界。</span>
-      </div>
-      <div class="kv-row">
-        <span class="kv-label">适用人群</span>
-        <span class="kv-value">AI应用开发者、教育编程爱好者、红蓝队实验人员</span>
-      </div>
-      <div class="card-source">
-        <a href="https://www.theregister.com/ai-and-ml/2026/11/10/14-year-old-creates-tool-for-ai-agents-to-band-together-like-a-team/5308841" target="_blank" rel="noopener">官方链接 →</a>
-      </div>
-    </div>
   </div>
 
   <div class="footer">
-    由 AI 自动生成 &nbsp;·&nbsp; 2027年01月01日 &nbsp;·&nbsp;
+    由 AI 自动生成 &nbsp;·&nbsp; 2027年01月02日 &nbsp;·&nbsp;
     <a href="history.html">查看历史记录 →</a>
   </div>
 </div>
